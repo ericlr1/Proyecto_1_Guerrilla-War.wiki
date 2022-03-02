@@ -15,4 +15,4 @@
 
 
 
-[Volver al inicio](
+[Volver al inicio](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/General-analysis)
