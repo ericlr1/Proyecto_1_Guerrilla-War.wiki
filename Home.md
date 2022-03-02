@@ -4,15 +4,18 @@ Welcome to the Proyecto_1_Guerrilla-War wiki!
 ## **Team photo**
 
 ## **Team members**
-David Ruiz
+**David Ruiz**
 
-Guillen Aixut
+**Guillem Aixut**
+* [GuillemAixut](https://github.com/GuillemAixut)
 
-Eric Luque
+**Eric Luque**
+*[ericlr1](https://github.com/ericlr1)
 
-Marcel Sunyer
+**Marcel Sunyer**
+*[MarcelSunyer](https://github.com/MarcelSunyer)
 
-Alex Dalmau
+**Alex Dalmau**
 
 ## **Index:**
 1. [General analysis](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/General-analysis)
