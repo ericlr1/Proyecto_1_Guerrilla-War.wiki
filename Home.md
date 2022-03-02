@@ -10,10 +10,10 @@ Welcome to the Proyecto_1_Guerrilla-War wiki!
 * [GuillemAixut](https://github.com/GuillemAixut)
 
 **Eric Luque**
-*[ericlr1](https://github.com/ericlr1)
+* [ericlr1](https://github.com/ericlr1)
 
 **Marcel Sunyer**
-*[MarcelSunyer](https://github.com/MarcelSunyer)
+* [MarcelSunyer](https://github.com/MarcelSunyer)
 
 **Alex Dalmau**
 
