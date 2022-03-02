@@ -25,4 +25,7 @@ Welcome to the Proyecto_1_Guerrilla-War wiki!
 5. Art
 6. [External Links](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/External-Links)
 
+### Disclaimer:
+> We don't own any of the information or images of this wiki. Guerrilla Warr and all of the content used for the wiki is property of SNK. Every piece of >content is used and can be used by anyone for non-commercial projects.
+
 
