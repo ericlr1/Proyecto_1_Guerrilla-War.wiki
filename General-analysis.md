@@ -1,4 +1,4 @@
-# **General analysis**
+
 ## **Page Content**
 1. [Genre]()
 2. [Technical profile]()
