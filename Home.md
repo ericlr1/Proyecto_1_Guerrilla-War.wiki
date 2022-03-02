@@ -7,6 +7,7 @@ The game is divided in different levels in which you have to kill all the enemie
 
 ![](https://www.arcade-museum.com/images/118/1181242121199.png)
 ![](https://www.arcade-museum.com/images/118/1181242121196.png)
+![](https://www.arcade-museum.com/images/118/1181242121197.png)
 
 
 ## **Team photo**
