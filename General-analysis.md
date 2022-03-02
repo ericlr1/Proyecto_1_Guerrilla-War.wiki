@@ -26,6 +26,7 @@ A game from Arcadia Systems, published in 1988. The game has a story very simila
 **Caliber 50**
 
 A game from Athena, published in 1989. It is also a top view third person shooter. The art style is pretty similar to Guerrilla War because it uses the same colour palette. 
+
 ![](http://adb.arcadeitalia.net/media/mame.current/ingames/calibr50.png?release=202)
 ![](http://adb.arcadeitalia.net/media/mame.current/gameovers/calibr50.png?release=202)
 ## **Technical profile**
