@@ -1,6 +1,8 @@
 Welcome to the Proyecto_1_Guerrilla-War wiki!
 # Guerrilla War
 
+Guerrilla war is a...
+
 ## **Team photo**
 
 ## **Team members**
