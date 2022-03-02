@@ -1,8 +1,8 @@
 
 ## **Page Content**
-1. [Genre]()
-2. [Technical profile]()
-3. [History of the game]()
+1. [Genre](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/General-analysis#genre)
+2. [Technical profile](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/General-analysis#technical-profile)
+3. [History of the game](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/General-analysis#history-of-the-game)
 
 ## **Genre**
 
