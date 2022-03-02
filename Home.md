@@ -9,6 +9,6 @@ Welcome to the Proyecto_1_Guerrilla-War wiki!
 3. UI
 4. Audio
 5. Art
-6. External Links
+6. [External Links](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/External-Links)
 
 
