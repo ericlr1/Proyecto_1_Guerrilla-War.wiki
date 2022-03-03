@@ -34,7 +34,8 @@ The game is divided in different levels in which you have to kill all the enemie
 4. Audio
 5. Art
 6. [External Links](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/External-Links)
-Go Up(
+
+Go [Up](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki#guerrilla-war)
 ### Disclaimer:
 > We don't own any of the information or images of this wiki. Guerrilla Warr and all of the content used for the wiki is property of SNK. Every piece of >content is used and can be used by anyone for non-commercial projects.
 
