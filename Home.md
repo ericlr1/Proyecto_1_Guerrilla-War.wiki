@@ -26,6 +26,7 @@ The game is divided in different levels in which you have to kill all the enemie
 * [MarcelSunyer](https://github.com/MarcelSunyer)
 
 **Alex Dalmau**
+* [Dalmex](https://github.com/Dalmex)
 
 ## **Index:**
 1. [General analysis](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/General-analysis)
