@@ -14,4 +14,4 @@ From the trains we will access the big city, full of yellow and gray buildings, 
 long street in the last stage.![](http://www.thealmightyguru.com/Wiki/images/thumb/2/2f/Guerrilla_War_-_ARC_-_Map_-_4_-_Capitol.png/154px-Guerrilla_War_-_ARC_-_Map_-_4_-_Capitol.png)
 ## **LEVEL 5:**
 The last stage is clearly the home of the boss, a large mansion with a long walkway lined with
-palm trees and at its end the sea.![](http://www.thealmightyguru.com/Wiki/images/thumb/d/df/Guerrilla_War_-_ARC_-_Map_-_5_-_Palace.png/258px-Guerrilla_War_-_ARC_-_Map_-_5_-_Palace.png)
+palm trees and ending with the sea.![](http://www.thealmightyguru.com/Wiki/images/thumb/d/df/Guerrilla_War_-_ARC_-_Map_-_5_-_Palace.png/258px-Guerrilla_War_-_ARC_-_Map_-_5_-_Palace.png)
