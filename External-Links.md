@@ -49,6 +49,26 @@ https://www.nintendo.com/es_LA/games/detail/arcade-archives-guerrilla-war-switch
 
 
 # Art
+https://www.youtube.com/watch?v=jCYKNKPXv1w
+
+https://snk.fandom.com/wiki/Guerrilla_War
+
+https://videogamegeek.com/videogame/80909/guerrilla-war
+
+https://gamefaqs.gamespot.com/arcade/584068-guerrilla-war/reviews/34138
+
+http://www.thealmightyguru.com/Wiki/index.php?title=File:Guerrilla_War_-_ARC_-_Map_-_3_-_Coal_Mine.png
+
+https://spritedatabase.net/game/223
+
+https://snk.fandom.com/wiki/Guerrilla_War
+
+https://craftpix.net/?s=guerrilla+war+snk
+
+https://www.mobygames.com/genre/sheet/2d-scrolling/
+
+https://yopcgames.com/guerrilla-war-download/
+
 
 Go [Up](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/External-Links#general-analysis) 
 
