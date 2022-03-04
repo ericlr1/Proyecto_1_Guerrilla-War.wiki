@@ -50,4 +50,6 @@ https://www.nintendo.com/es_LA/games/detail/arcade-archives-guerrilla-war-switch
 
 # Art
 
-Go [Up](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/External-Links#general-analysis) Go [Home](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki#guerrilla-war)
+Go [Up](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/External-Links#general-analysis) 
+
+Go [Home](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki#guerrilla-war)
