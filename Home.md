@@ -33,7 +33,7 @@ The game is divided in different levels in which you have to kill all the enemie
 2. Design
 3. UI
 4. Audio
-5. [Art](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/Mood-analysis)
+5. [Art](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/Art)
 6. [External Links](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/External-Links)
 
 Go [Up](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki#guerrilla-war)
