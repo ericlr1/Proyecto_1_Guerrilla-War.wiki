@@ -1,7 +1,7 @@
 ##  **LEVEL 1:**
 Inspired by the arrival on the island by boat, the character enters the jungle surrounded by palm
 trees where he will later arrive at some plantations/country house that will lead to a bridge
-located in a river that he must cross.
+located in a river that he must cross.![](http://www.thealmightyguru.com/Wiki/images/thumb/8/85/Guerrilla_War_-_ARC_-_Map_-_1_-_Farm.png/292px-Guerrilla_War_-_ARC_-_Map_-_1_-_Farm.png)
 ## **LEVEL 2:**
 Once across the bridge, the character finds himself in a fortified village around water canals,
 crops, and picturesque houses with tiled roofs.
