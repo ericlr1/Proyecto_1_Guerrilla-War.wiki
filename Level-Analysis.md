@@ -1,0 +1,16 @@
+##  **LEVEL 1:**
+Inspired by the arrival on the island by boat, the character enters the jungle surrounded by palm
+trees where he will later arrive at some plantations/country house that will lead to a bridge
+located in a river that he must cross.
+## **LEVEL 2:**
+Once across the bridge, the character finds himself in a fortified village around water canals,
+crops, and picturesque houses with tiled roofs.
+## **LEVEL 3:**
+Leaving the town we find a large swamp that we must cross to reach the train tunnel area and
+the train bridge across another river.
+## **LEVEL 4:**
+From the trains we will access the big city, full of yellow and gray buildings, which will lead to a
+long street in the last stage.
+## **LEVEL 5:**
+The last stage is clearly the home of the boss, a large mansion with a long walkway lined with
+palm trees and at its end the sea.
