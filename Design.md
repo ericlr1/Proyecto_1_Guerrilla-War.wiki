@@ -17,7 +17,7 @@ When you pick up the rocket launcher from the ground a new counter is added unde
 `Grenades` (Item)(object/secondary weapon with which our character appears)
 At the beginning of each level our character appears with 50 grenades (you can see the number of grenades in a counter under a grenade image at the top left of the screen), to recharge the amount of grenades you have you must rescue the hostages that are on the map.
 
-`Green tank`(Power Up/Down) (there are 2 types of tanks: green and orange)We can use it or an enemy depending on who picks it up first, when we kill an enemy that is in a green tank it comes out of the tank, dies and leaves the green tank again as a power up so we can pick it up.
+`Green Tank`(Power Up/Down) (there are 2 types of tanks: green and orange)We can use it or an enemy depending on who picks it up first, when we kill an enemy that is in a green tank it comes out of the tank, dies and leaves the green tank again as a power up so we can pick it up.
 
 ### Enemies:
 ### Bosses:
