@@ -149,15 +149,15 @@ Right - `Right Arrow Key`---------------Right - `G Key`
 
 -Shoot/Grenades
 
-Shoot - `Ctrl Key`----------------------Shoot - `A Key`
+Shoot - `Ctrl Key`-----------------------Shoot - `A Key`
 
 Grenades - `Alt Key`--------------------Grenades - `S Key`
 
 -Aim
 
-Left - `Z Key`--------------------------Left - `N Key`
+Left - `Z Key`-----------------------------Left - `N Key`
 
-Right - `X Key`-------------------------Right - `M Key`
+Right - `X Key`---------------------------Right - `M Key`
 
 **Player 2**
 
