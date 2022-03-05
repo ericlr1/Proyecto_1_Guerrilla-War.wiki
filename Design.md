@@ -118,6 +118,10 @@ It is a locomotive that shoots 1 burst of 3 missiles, which moves up and down a 
 
 It is a "Large Tank" that fires bursts of 3 missiles without pause while moving in all directions rapidly, even diagonally.
 
+**Level 5** `The Tyrannical Dictator`
+
+He is on the roof of his headquarters along with 6 military cannons which launch bursts of 5 missiles while the dictator goes from one side to another dodging all the attacks you throw at him, once destroyed the military cannons the dictator will run away to his ship and abandoned the island, but not before dropping a couple of aerial bombs on you without success.
+
 ## Gameplay
 ## Controls
 ### Disclaimer:
