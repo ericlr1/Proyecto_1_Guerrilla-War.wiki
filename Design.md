@@ -1,2 +1,4 @@
-## Narrative structure:
-## Mood Analysis
+## Narrative structure
+## Analysis of each level
+## Gameplay
+## Controls
