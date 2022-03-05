@@ -135,7 +135,7 @@ With the joystick you move the character up, down, left, right and diagonally, t
 
 In order to play Guerrilla War on PC you need to make use of an Arcade or NES game emulator, in our case we have based on the controls used by the Arcade emulator "mame".
 
-**Player 1**----------------------------**Player 2**
+**Player 1**-------------------------------**Player 2**
                                         
 -Movement                               
                                         
