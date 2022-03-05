@@ -22,6 +22,10 @@ Level 5: `Hard`
 
 ### Items/Power-ups:
 
+**Grenades** `Item` (object/secondary weapon with which our character appears)
+
+At the beginning of each level our character appears with 50 grenades (you can see the number of grenades in a counter under a grenade image at the top left of the screen), to recharge the amount of grenades you have you must rescue the hostages that are on the map.
+
 **Machine Gun** `Item` (main weapon with which our character appears)
 Fires bullets at constant speed and without the need to reload.
 
@@ -29,9 +33,9 @@ Fires bullets at constant speed and without the need to reload.
 
 When you pick up the rocket launcher from the ground a new counter is added under the grenade counter where it indicates how many times you can fire the rocket launcher, when you rescue a hostage it recharges the rocket launcher ammo to the maximum.
 
-**Grenades** `Item` (object/secondary weapon with which our character appears)
+**Flamethrower** `Power Up` (released when defeating a red soldier) 
 
-At the beginning of each level our character appears with 50 grenades (you can see the number of grenades in a counter under a grenade image at the top left of the screen), to recharge the amount of grenades you have you must rescue the hostages that are on the map.
+When you pick up the flamethrower from the ground a new counter is added below the grenade counter where it indicates how many times you can fire the flamethrower, when rescuing a hostage the flamethrower will be recharged to the maximum.
 
 **Green Tank** `Power Up/Down` (there are 2 types of tanks: green and orange)
 
