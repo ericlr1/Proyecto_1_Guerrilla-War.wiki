@@ -48,6 +48,10 @@ There are also the green soldiers that are lying down, which shoot the same as t
 
 As you advance you find green soldiers with cannons. (The cannonball is like a grenade).
 
+**Red soldier**
+
+It is like the green soldier but he cannot throw grenades and when shooting he launches a burst of 3 shots, when killing a red soldier he releases a power up, in level 1 the rocket launcher, from level 2 they can also release flamethrowers).
+
 ### Bosses:
 ## Gameplay
 ## Controls
