@@ -1,7 +1,7 @@
 Welcome to the Proyecto_1_Guerrilla-War wiki!
 # Guerrilla War
 
-Guerrilla war is an arcade Shoot 'em up game about a commando trying to free a Caribbean Island from a cruel dictator. It was developed by SNK in 1987 for arcade and got multiple ports like NES and Commodore 64. 
+Guerrilla war is an arcade Shoot 'em up game about a commando trying to free a Caribbean Island from a cruel dictator. It was developed by [SNK](https://www.snk-corp.co.jp/us/) in 1987 for arcade and got multiple ports like NES and Commodore 64. 
 
 The game is divided in different levels in which you have to kill all the enemies and collect power-ups and ride tanks. Every level is even more difficult and the game requires a constant progression of your skills. 
 
