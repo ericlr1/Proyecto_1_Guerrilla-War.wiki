@@ -1,4 +1,5 @@
 ## Narrative structure
+
 Twenty years after the Cuban Revolution took place, **SNK** created and released a game called **Guevara** in which the main characters are Che 
 Guevara (leader of the Cuban revolution) and Fidel Castro (important figure of the Cuban revolution). 
 
@@ -56,7 +57,15 @@ It is like the green soldier but he cannot throw grenades and when shooting he l
 
 Truck that only appears on horizontal dirt roads and once it reaches the opposite edge to the one it appeared on, it stops for a time interval, dduring this interval it may or may not release a green soldier, once the interval is over it disappears along the nearest edge).
 
+
+
 ### Bosses:
+
+**Level 1** `Looks like a kind of commander or captain`
+ 
+He directs troops to attack you in a formation around him doing in turn shield so you can not attack the boss without first defeating the soldiers and open an opening to attack the boss, also the boss is calling soldiers to cover the openings that the player is doing.
+When the boss flees backwards begins phase 2 of the boss where we attack a helicopter that fires missile blasts forward and from which descend every so often 2 soldiers, one on each side of the helicopter.
+
 ## Gameplay
 ## Controls
 ### Disclaimer:
