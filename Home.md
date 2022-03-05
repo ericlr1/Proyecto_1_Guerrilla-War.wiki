@@ -12,7 +12,7 @@ The game is divided in different levels in which you have to kill all the enemie
 
 ## **Team photo**
 
-![Foto Grupal](https://user-images.githubusercontent.com/99950345/156898039-d1739fa2-158a-4ed0-8092-d408a351c8fd.png)
+![Foto Grupal](https://user-images.githubusercontent.com/99950345/156898072-1beccfa3-02bf-4fa7-9faf-b29e2f127016.png)
 
 ## **Team members**
 **David Ruiz**
