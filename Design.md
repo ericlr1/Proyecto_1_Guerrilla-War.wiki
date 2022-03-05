@@ -178,14 +178,21 @@ He is on the roof of his headquarters along with 6 military cannons which launch
 
 | Items/Power-ups | Level 1 | Level 2 | Level 3 | Level 4 | Level 5 |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ------------- | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | 
-| ------------- | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | 
-| ------------- | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | 
-| ------------- | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | 
-| ------------- | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | 
-| ------------- | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | 
-| ------------- | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | 
-| ------------- | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | 
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 
 ## Gameplay
 
