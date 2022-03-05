@@ -42,11 +42,21 @@ When you pick up the rocket launcher from the ground a new counter is added unde
 
 When you pick up the flamethrower from the ground a new counter is added below the grenade counter where it indicates how many times you can fire the flamethrower, when rescuing a hostage the flamethrower will be recharged to the maximum.
 
+![Lanzallamas](https://user-images.githubusercontent.com/99950345/156897376-cdeadd3b-ae8a-4ea3-852f-475807fe76cc.png)
+![Lanzallamas Suelo](https://user-images.githubusercontent.com/99950345/156897379-87b7b7b1-8f40-47e1-8adc-cc0342d828e5.png)
+![Powr Up Contador](https://user-images.githubusercontent.com/99950345/156897383-00fe8007-b79f-46b0-b043-cb29ccd4e3e1.png)
+
 **Green Tank** `Power Up/Down` (there are 2 types of tanks: green and orange)
 
 We can use it or an enemy depending on who picks it up first, when we kill an enemy that is in a green tank it comes out of the tank, dies and leaves the green tank again as a power up so we can pick it up.
 When we drive the tank it has a fuel bar that is decreasing little by little, if the enemies hit you the fuel bar goes down a lot, once the time of the bar is over the tank is destroyed. 
 When we get on the tank the indicators of the grenades and rocket launcher disappear and an indicator appears that tells us how many shots we can make with the tank (50), if we rescue a hostage while we are in the tank, we will be the shots that you can make with the tank are recharged (the indicator will go up to 50 shots available, in addition 4 bars of the fuel bar will be refilled.
+
+![Tanque Verde](https://user-images.githubusercontent.com/99950345/156897403-c5320a55-7073-4890-8674-f5b1b83268cf.png)
+
+![Fuel Indicator](https://user-images.githubusercontent.com/99950345/156897407-2ca14ded-ac8f-4228-8173-269f82fe4b53.png)
+![Powr Up Contador](https://user-images.githubusercontent.com/99950345/156897408-33410da4-b273-4492-91e3-b49cae0772f9.png)
+
 
 (Curiosity: when leaving a broken tank only the missile launcher counter returns, the grenade counter only returns when you take another power up, for example the rocket launcher)
 
@@ -54,6 +64,8 @@ When we get on the tank the indicators of the grenades and rocket launcher disap
 
 The mines are hidden in the ground and are only visible when the player gets close to them, which makes them appear and depending on the distance they start flashing and making sounds.
 Several mines can appear in a row, there will not necessarily be only one.
+
+![Minas](https://user-images.githubusercontent.com/99950345/156897425-9dc164af-5ea1-43bf-8f30-c506aefdbe1d.png)
 
 **Hostages** `Power Up` 
 
