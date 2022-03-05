@@ -177,7 +177,7 @@ He is on the roof of his headquarters along with 6 military cannons which launch
 ![Boss 5](https://user-images.githubusercontent.com/99950345/156897572-03b277eb-0e9e-49b5-9f6c-a3b1253bee74.png)
 
 | Items/Power-ups | Level 1 | Level 2 | Level 3 | Level 4 | Level 5 |
-| Grenades | Yes | ------------- | ------------- | ------------- | ------------- |
+| Grenades        |   Yes   | ------------- | ------------- | ------------- | ------------- |
 | Machine Gun | Yes | ------------- | ------------- | ------------- | ------------- |
 | Rockket Launcher | Yes | ------------- | ------------- | ------------- | ------------- |
 | Flamethrower | Yes | ------------- | ------------- | ------------- | ------------- |
