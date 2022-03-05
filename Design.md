@@ -8,7 +8,7 @@ When the game was popularized/distributed worldwide, multiple changes and modifi
 
 ## Analysis of each level
 ### -Items/Power-ups:
-`Machine gun` (Item) (main weapon with which our character appears)
+`Machine Gun` (Item) (main weapon with which our character appears)
 Fires bullets at constant speed and without the need to reload.
 ## Gameplay
 ## Controls
