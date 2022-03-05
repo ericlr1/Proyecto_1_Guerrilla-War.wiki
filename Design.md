@@ -83,6 +83,10 @@ Fires 1 burst of 3 missiles while moving in a clear pattern and without moving d
 
 Carries a flamethrower and shoots fireballs one at a time, otherwise he is like a green soldier).
 
+**Rocket Launcher Tank** `It's the size of an orange tank` 
+
+It has a missile launcher on top from which missiles come out one at a time.
+
 ### Bosses:
 
 **Level 1** `Looks like a kind of commander or captain`
