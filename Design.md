@@ -185,6 +185,7 @@ The controls of the SNK arcade machine as you can see in the pictures has a joys
 With the joystick you move the character up, down, left, right and diagonally, turning the yellow part of the joystick we make the character point sideways and with the black buttons you throw the grenades and with the yellow buttons you shoot with the weapon you have.
 
 ![Controles Arcade Version](https://user-images.githubusercontent.com/99950345/156897307-be494d42-fbc8-4c5b-bc9a-3ec914502ae8.png)
+![Arcade Controles](https://user-images.githubusercontent.com/99950345/156897820-e61a40af-2736-4c24-a8cc-ebd2ce089711.PNG)
 
 **PC:**
 
