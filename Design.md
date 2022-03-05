@@ -127,7 +127,17 @@ He is on the roof of his headquarters along with 6 military cannons which launch
 
 **Arcade:**
 
+The controls of the SNK arcade machine as you can see in the pictures has a joystick and 4 buttons by player (2 players maximum).
+With the joystick you move the character up, down, left, right and diagonally, turning the yellow part of the joystick we make the character point sideways and with the black buttons you throw the grenades and with the yellow buttons you shoot with the weapon you have.
+
+
 **PC:**
+
+In order to play Guerrilla War on PC you need to make use of an Arcade or NES game emulator, in our case we have based on the controls used by the Arcade emulator "mame".
+
+**Player 1**
+
+  Movement
 
 ### Disclaimer:
 > We don't own any of the information or images of this wiki. Guerrilla Warr and all of the content used for the wiki is property of SNK. Every piece of content is used and can be used by anyone for non-commercial projects.
