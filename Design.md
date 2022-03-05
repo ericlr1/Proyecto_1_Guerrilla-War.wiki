@@ -130,8 +130,7 @@ He is on the roof of his headquarters along with 6 military cannons which launch
 The controls of the SNK arcade machine as you can see in the pictures has a joystick and 4 buttons by player (2 players maximum).
 With the joystick you move the character up, down, left, right and diagonally, turning the yellow part of the joystick we make the character point sideways and with the black buttons you throw the grenades and with the yellow buttons you shoot with the weapon you have.
 
-
-![](https://ibb.co/zx873Yp)
+![Controles Arcade Version](https://user-images.githubusercontent.com/99950345/156897307-be494d42-fbc8-4c5b-bc9a-3ec914502ae8.png)
 
 **PC:**
 
