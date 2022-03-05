@@ -75,6 +75,9 @@ It is like the green soldier but he cannot throw grenades and when shooting he l
 
 Truck that only appears on horizontal dirt roads and once it reaches the opposite edge to the one it appeared on, it stops for a time interval, dduring this interval it may or may not release a green soldier, once the interval is over it disappears along the nearest edge).
 
+**Large Tank** `Larger tank than the previous ones` 
+
+Fires 1 burst of 3 missiles while moving in a clear pattern and without moving diagonally)
 
 
 ### Bosses:
