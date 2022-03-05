@@ -28,6 +28,9 @@ When we get on the tank the indicators of the grenades and rocket launcher disap
 The mines are hidden in the ground and are only visible when the player gets close to them, which makes them appear and depending on the distance they start flashing and making sounds.
 Several mines can appear in a row, there will not necessarily be only one.
 
+**Hostages** `Power Up` 
+When rescuing a hostage this will recharge us to the maximum ammunition grenades (if we do not have another power up), rocket launchers, missile launchers or fuel tank minimally.
+
 ### Enemies:
 ### Bosses:
 ## Gameplay
