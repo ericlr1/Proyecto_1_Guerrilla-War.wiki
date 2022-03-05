@@ -7,8 +7,10 @@ In this game they reflected the war that led to the defeat of the dictator Fulgu
 When the game was popularized/distributed worldwide, multiple changes and modifications were made to hide any communist praise in the game, the game was renamed **Guerrilla Wars**, where two unnamed rebel commandos must infiltrate a Caribbean island to free it from the clutches of a tyrannical dictator.
 
 ## Analysis of each level
-### -Items/Power-ups:
+### Items/Power-ups:
 `Machine Gun` (Item) (main weapon with which our character appears)
 Fires bullets at constant speed and without the need to reload.
+### Enemies:
+### Bosses:
 ## Gameplay
 ## Controls
