@@ -124,5 +124,10 @@ He is on the roof of his headquarters along with 6 military cannons which launch
 
 ## Gameplay
 ## Controls
+
+**Arcade:**
+
+**PC:**
+
 ### Disclaimer:
 > We don't own any of the information or images of this wiki. Guerrilla Warr and all of the content used for the wiki is property of SNK. Every piece of content is used and can be used by anyone for non-commercial projects.
