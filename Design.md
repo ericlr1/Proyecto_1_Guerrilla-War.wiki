@@ -38,7 +38,7 @@ When rescuing a hostage this will recharge us to the maximum ammunition grenades
 
 ### Enemies:
 
-**Green soldiers** 
+**Green soldiers** `There are two types of soldiers: green and red`
 
 They appear at the edges or at the top of the screen, they can attack with grenades or with their machine gun 
 
