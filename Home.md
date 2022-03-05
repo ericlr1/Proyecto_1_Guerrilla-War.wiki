@@ -12,6 +12,8 @@ The game is divided in different levels in which you have to kill all the enemie
 
 ## **Team photo**
 
+![WhatsApp Image 2022-03-04 at 10 10 05 AM](https://user-images.githubusercontent.com/99950345/156898016-4ee3617d-0976-4d82-a748-78be36f13304.jpeg)
+
 ## **Team members**
 **David Ruiz**
 * [xdavido](https://github.com/xdavido)
