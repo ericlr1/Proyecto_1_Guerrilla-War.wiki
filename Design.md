@@ -240,8 +240,8 @@ In order to play Guerrilla War on PC you need to make use of an Arcade or NES ga
 | - Left | `Left Arrow Key` | `D Key` |
 | - Right | `Right Arrow Key` | `G Key` |
 | Shoot/Grenades | | |
-| - Shoot | `Left Ctrl Key` | `A Key` |
-| - Grenades | `Left Alt Key` | `S Key` |
+| - Shoot | `Ctrl Key` | `A Key` |
+| - Grenades | `Alt Key` | `S Key` |
 | Aim | | |
 | - Left | `Z Key` | `N Key` |
 | - Rigt | `X Key` | `M Key` |
