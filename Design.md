@@ -110,11 +110,11 @@ When the boss flees backwards begins phase 2 of the boss where we attack a helic
 
 Fires 3 quick bursts of 3 grenades while moving in all directions quickly, except diagonally.
 
-**Level 3**
+**Level 3** `A guy in a locomotive`
 
 It is a locomotive that shoots 1 burst of 3 missiles, which moves up and down a rail while 2 green soldiers appear on the sides of the locomotive.
 
-**Level 4**
+**Level 4** `It is a "Large Tank"`
 
 It is a "Large Tank" that fires bursts of 3 missiles without pause while moving in all directions rapidly, even diagonally.
 
