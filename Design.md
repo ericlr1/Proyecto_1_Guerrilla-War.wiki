@@ -233,15 +233,15 @@ With the joystick you move the character up, down, left, right and diagonally, t
 In order to play Guerrilla War on PC you need to make use of an Arcade or NES game emulator, in our case we have based on the controls used by the Arcade emulator "mame".
 
 | :--- | :---: | :---: |
-| Movement | Player 1 | Player 2 |
+| Movement | **Player 1** | **Player 2** |
 | Up | `Up Arrow Key` | `R Key` |
 | Down | `Down Arrow Key` | `F Key` |
 | Left | `Left Arrow Key` | **D Key` |
 | Right | `Right Arrow Key` | `G Key` |
-| Shoot/Grenades | Player 1 | Player 2 |
+| Shoot/Grenades | **Player 1** | **Player 2** |
 | Shoot | `Ctrl Key` | `A Key` |
 | Grenades | `Alt Key` | `S Key` |
-| Aim | Player 1 | Player 2 |
+| Aim | **Player 1** | **Player 2** |
 | Left | `Z Key` | `N Key` |
 | Rigt | `X Key` | `M Key` |
 
