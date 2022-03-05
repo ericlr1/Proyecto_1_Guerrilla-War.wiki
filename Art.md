@@ -46,3 +46,5 @@ The last stage is clearly the home of the boss, a large mansion with a long walk
 palm trees and ending with the sea.
 
 ![](http://www.thealmightyguru.com/Wiki/images/thumb/d/df/Guerrilla_War_-_ARC_-_Map_-_5_-_Palace.png/258px-Guerrilla_War_-_ARC_-_Map_-_5_-_Palace.png)
+### Disclaimer:
+> We don't own any of the information or images of this wiki. Guerrilla Warr and all of the content used for the wiki is property of SNK. Every piece of content is used and can be used by anyone for non-commercial projects.
