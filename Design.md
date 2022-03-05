@@ -77,11 +77,11 @@ When rescuing a hostage this will recharge us to the maximum ammunition grenades
 
 **Green Soldier** `There are two types of soldiers: green and red`
 
-They appear at the edges or at the top of the screen, they can attack with grenades or with their machine gun (when attacking with the machine gun, they shoot consecutive shots and from level 2 onwards, bursts of 3 shots like the red ones), if we get very close to the enemies they start running in the opposite direction to us until they disappear from the screen from the sides or from above) 
+They appear at the edges or at the top of the screen, they can attack with grenades or with their machine gun (when attacking with the machine gun, they shoot consecutive shots and from level 2 onwards, bursts of 3 shots like the red ones, if we get very close to the enemies they start running in the opposite direction to us until they disappear from the screen from the sides or from above.
 
 ![Soldado Verde Comun](https://user-images.githubusercontent.com/99950345/156897457-4135d63d-7332-4965-a0da-cf64353f7b00.png)
 
-(other green soldiers only place barricades in a horizontal line to block their way, if they place the whole line of barricades they disappear along the nearest edge of the screen) 
+Other green soldiers only place barricades in a horizontal line to block their way, if they place the whole line of barricades they disappear along the nearest edge of the screen.
 
 ![Soldado Verde Barricada](https://user-images.githubusercontent.com/99950345/156897477-d98b12bc-3505-4427-9248-f854dfca4030.png)
 
@@ -101,13 +101,13 @@ It is like the green soldier but he cannot throw grenades and when shooting he l
 
 **Military Truck** 
 
-Truck that only appears on horizontal dirt roads and once it reaches the opposite edge to the one it appeared on, it stops for a time interval, dduring this interval it may or may not release a green soldier, once the interval is over it disappears along the nearest edge).
+Truck that only appears on horizontal dirt roads and once it reaches the opposite edge to the one it appeared on, it stops for a time interval, dduring this interval it may or may not release a green soldier, once the interval is over it disappears along the nearest edge.
 
 ![Camion Militar](https://user-images.githubusercontent.com/99950345/156897495-dcea0840-cfb0-42e1-9000-f6487f07f05b.png)
 
 **Large Tank** `Larger tank than the previous ones` 
 
-Fires 1 burst of 3 missiles while moving in a clear pattern and without moving diagonally)
+Fires 1 burst of 3 missiles while moving in a clear pattern and without moving diagonally.
 
 ![Tanque Grande](https://user-images.githubusercontent.com/99950345/156897502-ac4ba30b-0c6e-495b-80f8-cc543da90193.png)
 
