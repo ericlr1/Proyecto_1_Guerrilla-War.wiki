@@ -87,6 +87,10 @@ Fires 1 burst of 3 missiles while moving in a clear pattern and without moving d
 He directs troops to attack you in a formation around him doing in turn shield so you can not attack the boss without first defeating the soldiers and open an opening to attack the boss, also the boss is calling soldiers to cover the openings that the player is doing.
 When the boss flees backwards begins phase 2 of the boss where we attack a helicopter that fires missile blasts forward and from which descend every so often 2 soldiers, one on each side of the helicopter.
 
+**Level 2** `It is a "Large Tank"` 
+
+Fires 3 quick bursts of 3 grenades while moving in all directions quickly, except diagonally.
+
 ## Gameplay
 ## Controls
 ### Disclaimer:
