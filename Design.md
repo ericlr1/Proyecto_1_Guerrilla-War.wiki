@@ -1,6 +1,6 @@
 ## Narrative structure
 
-Twenty years after the Cuban Revolution took place, [SNK](https://www.snk-corp.co.jp/us/) created and released a game called **Guevara** in which the main characters are Che Guevara (leader of the Cuban revolution) and Fidel Castro (important figure of the [Cuban Revolution](https://es.wikipedia.org/wiki/Revoluci%C3%B3n_cubana)). 
+Twenty years after the [Cuban Revolution](https://es.wikipedia.org/wiki/Revoluci%C3%B3n_cubana) took place, [SNK](https://www.snk-corp.co.jp/us/) created and released a game called **Guevara** in which the main characters are Che Guevara (leader of the Cuban revolution) and Fidel Castro (important figure of the Cuban Revolution). 
 
 In this game they reflected the war that led to the defeat of the dictator Fulguencio Batista, including the recreation of the Granma landing. 
 
