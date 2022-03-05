@@ -206,8 +206,8 @@ The game is designed as a vertical scrolling game, the arcade game had a special
 
 On the map there are different places where the enemies can be covered as trenches or barricades, in some cases the player will have to break barricades to advance or eliminate the enemy from behind. There are also bridges that if broken slow down the player's passage through the river.
 
-![Posis](https://user-images.githubusercontent.com/99950345/156902945-d3cdd714-3faf-4883-8521-daddd8f1c495.png)
 ![Puente Destruible](https://user-images.githubusercontent.com/99950345/156902961-5f19b13c-a647-4c70-b86b-2317a7f36d15.PNG)
+![Posis](https://user-images.githubusercontent.com/99950345/156902945-d3cdd714-3faf-4883-8521-daddd8f1c495.png)
 
 At the start of the game the player is given a machine gun with no bullet limit and a limited number of grenades. As you progress through the game through the jungle, rivers, swamps and forests, we will find better weapons such as rocket launchers or flamethrowers and temporarily get on tanks which have greater firepower. Grenade, Rocket Launcher, and Flamethrower ammunition can be reset by rescuing hostages.
 
@@ -215,8 +215,8 @@ Since some weapons have limited ammo like grenades, it's best to save as much am
 
 In addition to defeating the enemy numbers that will appear as we advance, the hostages must also be saved, which will add points to add extra lives and the ammunition of grenades, rocket launchers and flamethrowers will be restored. But if they are killed in the crossfire, the score will be drastically reduced. At the end of each level there is a stage boss that must be defeated.
 
-![Salvar Rehen](https://user-images.githubusercontent.com/99950345/156902966-8664bc65-5ac3-4cf9-a561-80072c8753f5.png)
 ![Muerte Rehen](https://user-images.githubusercontent.com/99950345/156902965-d4254caf-29b2-44b6-861c-4cb923eacfea.png)
+![Salvar Rehen](https://user-images.githubusercontent.com/99950345/156902966-8664bc65-5ac3-4cf9-a561-80072c8753f5.png)
 
 ## Controls
 
