@@ -37,6 +37,12 @@ Several mines can appear in a row, there will not necessarily be only one.
 When rescuing a hostage this will recharge us to the maximum ammunition grenades (if we do not have another power up), rocket launchers, missile launchers or fuel tank minimally.
 
 ### Enemies:
+
+**Green soldiers** 
+
+They appear at the edges or at the top of the screen, they can attack with grenades or with their machine gun 
+
+
 ### Bosses:
 ## Gameplay
 ## Controls
