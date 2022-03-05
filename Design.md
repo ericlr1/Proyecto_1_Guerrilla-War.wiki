@@ -11,6 +11,9 @@ When the game was popularized/distributed worldwide, multiple changes and modifi
 `Machine Gun` (Item) (main weapon with which our character appears)
 Fires bullets at constant speed and without the need to reload.
 
+`Rocket Launcher` (Power Up) (released when defeating a red soldier)
+When you pick up the rocket launcher from the ground a new counter is added under the grenade counter where it indicates how many times you can fire the rocket launcher, when you rescue a hostage it recharges the rocket launcher ammo to the maximum.
+
 `Grenades` (Item)(object/secondary weapon with which our character appears)
 At the beginning of each level our character appears with 50 grenades (you can see the number of grenades in a counter under a grenade image at the top left of the screen), to recharge the amount of grenades you have you must rescue the hostages that are on the map.
 ### Enemies:
