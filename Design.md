@@ -159,29 +159,5 @@ Left - `Z Key`-----------------------------Left - `N Key`
 
 Right - `X Key`---------------------------Right - `M Key`
 
-**Player 2**
-
--Movement
-
-Up - `R Key`
-
-Down - `F Key`
-
-Left - `D Key`
-
-Right - `G Key`
-
--Shoot/Grenades
-
-Shoot - `A Key`
-
-Grenades - `S Key`
-
--Aim
-
-Left - `N Key`
-
-Right - `M Key`
-
 ### Disclaimer:
 > We don't own any of the information or images of this wiki. Guerrilla Warr and all of the content used for the wiki is property of SNK. Every piece of content is used and can be used by anyone for non-commercial projects.
