@@ -1,1 +1,1 @@
-warestdryftugyhlik
+*Narrative structure:*
