@@ -79,6 +79,9 @@ Truck that only appears on horizontal dirt roads and once it reaches the opposit
 
 Fires 1 burst of 3 missiles while moving in a clear pattern and without moving diagonally)
 
+**Soldier with Flamethrower** `Is a green soldier` 
+
+Carries a flamethrower and shoots fireballs one at a time, otherwise he is like a green soldier).
 
 ### Bosses:
 
