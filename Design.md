@@ -71,49 +71,75 @@ Several mines can appear in a row, there will not necessarily be only one.
 
 When rescuing a hostage this will recharge us to the maximum ammunition grenades (if we do not have another power up), rocket launchers, missile launchers or fuel tank minimally.
 
+![Rehen](https://user-images.githubusercontent.com/99950345/156897446-a5583cfc-aa91-47e3-8e34-cb34db2538cb.png)
+
 ### Enemies:
 
 **Green Soldier** `There are two types of soldiers: green and red`
 
 They appear at the edges or at the top of the screen, they can attack with grenades or with their machine gun (when attacking with the machine gun, they shoot consecutive shots and from level 2 onwards, bursts of 3 shots like the red ones), if we get very close to the enemies they start running in the opposite direction to us until they disappear from the screen from the sides or from above) 
 
+![Soldado Verde Comun](https://user-images.githubusercontent.com/99950345/156897457-4135d63d-7332-4965-a0da-cf64353f7b00.png)
+
 (other green soldiers only place barricades in a horizontal line to block their way, if they place the whole line of barricades they disappear along the nearest edge of the screen) 
+
+![Soldado Verde Barricada](https://user-images.githubusercontent.com/99950345/156897477-d98b12bc-3505-4427-9248-f854dfca4030.png)
 
 There are also the green soldiers that are lying down, which shoot the same as the others but from level 2 onwards they fire 3 shots horizontally. 
 
+![Soldado Verde Comun Tumbado](https://user-images.githubusercontent.com/99950345/156897480-512c0576-7d5a-45b1-8090-57557b56a0ff.png)
+
 As you advance you find green soldiers with cannons. (The cannonball is like a grenade).
+
+![Soldado Verde con Cañon](https://user-images.githubusercontent.com/99950345/156897489-4f7244cf-9340-4e55-a7c3-b4031adac7dd.png)
 
 **Red Soldier** `There are two types of soldiers: green and red`
 
 It is like the green soldier but he cannot throw grenades and when shooting he launches a burst of 3 shots, when killing a red soldier he releases a power up, in level 1 the rocket launcher, from level 2 they can also release flamethrowers).
 
+![Soldado Rojo](https://user-images.githubusercontent.com/99950345/156897493-92e6c84a-311d-4eff-96f8-ddecf20c0b11.png)
+
 **Military Truck** 
 
 Truck that only appears on horizontal dirt roads and once it reaches the opposite edge to the one it appeared on, it stops for a time interval, dduring this interval it may or may not release a green soldier, once the interval is over it disappears along the nearest edge).
+
+![Camion Militar](https://user-images.githubusercontent.com/99950345/156897495-dcea0840-cfb0-42e1-9000-f6487f07f05b.png)
 
 **Large Tank** `Larger tank than the previous ones` 
 
 Fires 1 burst of 3 missiles while moving in a clear pattern and without moving diagonally)
 
+![Tanque Grande](https://user-images.githubusercontent.com/99950345/156897502-ac4ba30b-0c6e-495b-80f8-cc543da90193.png)
+
 **Flamethrower Soldier** `Is a green soldier` 
 
 Carries a flamethrower and shoots fireballs one at a time, otherwise he is like a green soldier).
+
+![Soldado con Lanzallamas](https://user-images.githubusercontent.com/99950345/156897506-eb669465-8166-48b4-891c-d69d849ec564.png)
 
 **Rocket Launcher Tank** `It's the size of an orange tank` 
 
 It has a missile launcher on top from which missiles come out one at a time.
 
+![Tanque Lanzacohetes](https://user-images.githubusercontent.com/99950345/156897510-5ed0d6ab-5fba-41c7-a5ad-6167b7833ed6.png)
+
 **Rocket Launcher Wagon**
 
 Wagon running back and forth on rails, with a soldier mounted with a rocket launcher.
+
+![Vagoneta Lanzacohetes](https://user-images.githubusercontent.com/99950345/156897511-744b47d7-a080-4286-aae3-f4eb334706b6.png)
 
 **Rocket Launcher Boat**
 
 Ship carrying a soldier with a missile launcher
 
+![Barco Lanzacohetes](https://user-images.githubusercontent.com/99950345/156897524-38a28385-f1d1-481e-bc5e-aeab5dcf204d.png)
+
 **Kamikaze Soldiers**
 
 They are soldiers that run in a straight line and chase you if you are very close to them, with mines in front at chest height, if they hit you they do the same damage as if you step on a mine on the ground) (When you kill them they drop the mine on the ground, in the place where you kill them.
+
+![Soldado Kamikaze](https://user-images.githubusercontent.com/99950345/156897532-0aedba34-d10a-4d23-9ef0-36c45708026a.png)
 
 ### Bosses:
 
