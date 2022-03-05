@@ -21,6 +21,8 @@ At the beginning of each level our character appears with 50 grenades (you can s
 When we drive the tank it has a fuel bar that is decreasing little by little, if the enemies hit you the fuel bar goes down a lot, once the time of the bar is over the tank is destroyed. 
 When we get on the tank the indicators of the grenades and rocket launcher disappear and an indicator appears that tells us how many shots we can make with the tank (50), if we rescue a hostage while we are in the tank, we will be the shots that you can make with the tank are recharged (the indicator will go up to 50 shots available, in addition 4 bars of the fuel bar will be refilled.
 
+(Curiosity: when leaving a broken tank only the missile launcher counter returns, the grenade counter only returns when you take another power up, for example the rocket launcher).
+
 Translated with www.DeepL.com/Translator (free version)
 
 ### Enemies:
