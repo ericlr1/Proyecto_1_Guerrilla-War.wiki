@@ -71,7 +71,7 @@ As you advance you find green soldiers with cannons. (The cannonball is like a g
 
 It is like the green soldier but he cannot throw grenades and when shooting he launches a burst of 3 shots, when killing a red soldier he releases a power up, in level 1 the rocket launcher, from level 2 they can also release flamethrowers).
 
-**Military truck** 
+**Military Truck** 
 
 Truck that only appears on horizontal dirt roads and once it reaches the opposite edge to the one it appeared on, it stops for a time interval, dduring this interval it may or may not release a green soldier, once the interval is over it disappears along the nearest edge).
 
@@ -79,7 +79,7 @@ Truck that only appears on horizontal dirt roads and once it reaches the opposit
 
 Fires 1 burst of 3 missiles while moving in a clear pattern and without moving diagonally)
 
-**Soldier with Flamethrower** `Is a green soldier` 
+**Flamethrower Soldier** `Is a green soldier` 
 
 Carries a flamethrower and shoots fireballs one at a time, otherwise he is like a green soldier).
 
