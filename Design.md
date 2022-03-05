@@ -40,7 +40,11 @@ When rescuing a hostage this will recharge us to the maximum ammunition grenades
 
 **Green soldiers** `There are two types of soldiers: green and red`
 
-They appear at the edges or at the top of the screen, they can attack with grenades or with their machine gun 
+They appear at the edges or at the top of the screen, they can attack with grenades or with their machine gun (when attacking with the machine gun, they shoot consecutive shots and from level 2 onwards, bursts of 3 shots like the red ones), if we get very close to the enemies they start running in the opposite direction to us until they disappear from the screen from the sides or from above) 
+
+(other green soldiers only place barricades in a horizontal line to block their way, if they place the whole line of barricades they disappear along the nearest edge of the screen) 
+
+There are also the green soldiers that are lying down, which shoot the same as the others but from level 2 onwards they fire 3 shots horizontally. 
 
 
 ### Bosses:
