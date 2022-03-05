@@ -1,4 +1,4 @@
-# Narrative structure
+## Narrative structure
 Twenty years after the Cuban Revolution took place, **SNK** created and released a game called **Guevara** in which the main characters are Che 
 Guevara (leader of the Cuban revolution) and Fidel Castro (important figure of the Cuban revolution). 
 
