@@ -137,7 +137,51 @@ In order to play Guerrilla War on PC you need to make use of an Arcade or NES ga
 
 **Player 1**
 
-  Movement
+Movement
+
+-Up - `Up Arrow Key`
+
+-Down - `Down Arrow Key`
+
+-Left - `Left Arrow Key`
+
+-Right - `Right Arrow Key`
+
+Shoot/Grenades
+
+Shoot - `Ctrl Key`
+
+Grenades - `Alt Key`
+
+Aim
+
+Left - `Z Key`
+
+Right - `X Key`
+
+**Player 2**
+
+Movement
+
+-Up - `R Key`
+
+-Down - `F Key`
+
+-Left - `D Key`
+
+-Right - `G Key`
+
+Shoot/Grenades
+
+Shoot - `A Key`
+
+Grenades - `S Key`
+
+Aim
+
+Left - `N Key`
+
+Right - `M Key`
 
 ### Disclaimer:
 > We don't own any of the information or images of this wiki. Guerrilla Warr and all of the content used for the wiki is property of SNK. Every piece of content is used and can be used by anyone for non-commercial projects.
