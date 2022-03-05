@@ -178,12 +178,12 @@ He is on the roof of his headquarters along with 6 military cannons which launch
 
 | Items/Power-ups | Level 1 | Level 2 | Level 3 | Level 4 | Level 5 |
 | Grenades | Yes | ------------- | ------------- | ------------- | ------------- |
-| Machine Gun | **Yes** | **Yes** | **Yes** | **Yes** | **Yes** |
-| Rockket Launcher | **Yes** | **Yes** | **Yes** | **Yes** | **Yes** |
-| Flamethrower | **Yes** | **Yes** | **Yes** | **Yes** | **Yes** |
-| Green Tank | **Yes** | **Yes** | **Yes** | **Yes** | **Yes** |
-| Mines | **Yes** | **Yes** | **Yes** | **Yes** | **Yes** |
-| Hostages | **Yes** | **Yes** | **Yes** | **Yes** | **Yes** |
+| Machine Gun | Yes | ------------- | ------------- | ------------- | ------------- |
+| Rockket Launcher | Yes | ------------- | ------------- | ------------- | ------------- |
+| Flamethrower | Yes | ------------- | ------------- | ------------- | ------------- |
+| Green Tank | Yes | ------------- | ------------- | ------------- | ------------- |
+| Mines | Yes | ------------- | ------------- | ------------- | ------------- |
+| Hostages | Yes | ------------- | ------------- | ------------- | ------------- |
 
 | Enemies | Level 1 | Level 2 | Level 3 | Level 4 | Level 5 |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
