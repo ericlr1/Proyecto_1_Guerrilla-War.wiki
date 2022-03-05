@@ -196,8 +196,8 @@ He is on the roof of his headquarters along with 6 military cannons which launch
 | Large Tank | **No** | **Yes** | **Yes** | **Yes** | **Yes** |
 | Flamethrower Soldier | **No** | **No** | **Yes** | **Yes** | **Yes** |
 | Rocket Launcher Tank | **No** | **No** | **Yes** | **Yes** | **Yes** |
-| Rocket Launcher Wagon | **No** | **No** | **Yes** | **Yes** | **Yes** |
-| Rocket Launcher Boat | **No** | **No** | **Yes** | **Yes** | **Yes** |
+| Rocket Launcher Wagon | **No** | **No** | **Yes** | **No** | **No** |
+| Rocket Launcher Boat | **No** | **No** | **Yes** | **No** | **No** |
 | Kamikaze Soldiers | **No** | **No** | **No** | **Yes** | **Yes** |
 
 ## Gameplay
