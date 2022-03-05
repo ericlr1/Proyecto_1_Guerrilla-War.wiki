@@ -34,7 +34,7 @@ The game is divided in different levels in which you have to kill all the enemie
 1. [General analysis](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/General-analysis)
 2. [Design](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/Design)
 3. [UI](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/UI)
-4. [Audio]
+4. [Audio](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/Audio)
 5. [Art](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/Art)
 6. [External Links](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/External-Links)
 
