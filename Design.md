@@ -95,6 +95,10 @@ Wagon running back and forth on rails, with a soldier mounted with a rocket laun
 
 Ship carrying a soldier with a missile launcher
 
+**Kamikaze Soldiers**
+
+They are soldiers that run in a straight line and chase you if you are very close to them, with mines in front at chest height, if they hit you they do the same damage as if you step on a mine on the ground) (When you kill them they drop the mine on the ground, in the place where you kill them.
+
 ### Bosses:
 
 **Level 1** `Looks like a kind of commander or captain`
@@ -109,6 +113,10 @@ Fires 3 quick bursts of 3 grenades while moving in all directions quickly, excep
 **Level 3**
 
 It is a locomotive that shoots 1 burst of 3 missiles, which moves up and down a rail while 2 green soldiers appear on the sides of the locomotive.
+
+**Level 4**
+
+It is a "Large Tank" that fires bursts of 3 missiles without pause while moving in all directions rapidly, even diagonally.
 
 ## Gameplay
 ## Controls
