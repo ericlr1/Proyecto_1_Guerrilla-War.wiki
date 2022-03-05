@@ -192,9 +192,12 @@ He is on the roof of his headquarters along with 6 military cannons which launch
 | Barricade Green Soldier | **Yes** | **Yes** | **Yes** | **Yes** | **Yes** |
 | Cannon Green Soldier | **Yes** | **Yes** | **Yes** | **Yes** | **Yes** |
 | Red Soldier | **Yes** | **Yes** | **Yes** | **Yes** | **Yes** |
-| Red Soldier | **Yes** | **Yes** | **Yes** | **Yes** | **Yes** |
-| Red Soldier | **Yes** | **Yes** | **Yes** | **Yes** | **Yes** |
-| Red Soldier | **Yes** | **Yes** | **Yes** | **Yes** | **Yes** |
+| Militar Truck | **Yes** | **Yes** | **Yes** | **Yes** | **Yes** |
+| Large Tank | **Yes** | **Yes** | **Yes** | **Yes** | **Yes** |
+| Flamethrower Soldier | **Yes** | **Yes** | **Yes** | **Yes** | **Yes** |
+| Rocket Launcher Tank | **Yes** | **Yes** | **Yes** | **Yes** | **Yes** |
+| Rocket Launcher Wagon | **Yes** | **Yes** | **Yes** | **Yes** | **Yes** |
+| Rocket Launcher Boat | **Yes** | **Yes** | **Yes** | **Yes** | **Yes** |
 
 ## Gameplay
 
