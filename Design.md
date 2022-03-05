@@ -179,13 +179,13 @@ He is on the roof of his headquarters along with 6 military cannons which launch
 | Primer encabezado | Segundo encabezado |
 | ------------- | ------------- |
 | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | 
-| Contenido de la celda | Contenido de la celda |
-| Contenido de la celda | Contenido de la celda |
-| Contenido de la celda | Contenido de la celda |
-| Contenido de la celda | Contenido de la celda |
-| Contenido de la celda | Contenido de la celda |
-| Contenido de la celda | Contenido de la celda |
-| Contenido de la celda | Contenido de la celda |
+| Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | 
+| Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | 
+| Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | 
+| Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | 
+| Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | 
+| Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | 
+| Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | 
 
 ## Gameplay
 
