@@ -24,7 +24,9 @@ When we get on the tank the indicators of the grenades and rocket launcher disap
 
 `(Curiosity: when leaving a broken tank only the missile launcher counter returns, the grenade counter only returns when you take another power up, for example the rocket launcher)`
 
-Translated with www.DeepL.com/Translator (free version)
+**Mines** `Power Down` 
+The mines are hidden in the ground and are only visible when the player gets close to them, which makes them appear and depending on the distance they start flashing and making sounds.
+Several mines can appear in a row, there will not necessarily be only one.
 
 ### Enemies:
 ### Bosses:
