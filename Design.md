@@ -95,7 +95,7 @@ As you advance you find green soldiers with cannons. (The cannonball is like a g
 
 **Red Soldier** `There are two types of soldiers: green and red`
 
-It is like the green soldier but he cannot throw grenades and when shooting he launches a burst of 3 shots, when killing a red soldier he releases a power up, in level 1 the rocket launcher, from level 2 they can also release flamethrowers).
+It is like the green soldier but he cannot throw grenades and when shooting he launches a burst of 3 shots, when killing a red soldier he releases a power up, rocket launcher or flamethrower release.
 
 ![Soldado Rojo](https://user-images.githubusercontent.com/99950345/156897493-92e6c84a-311d-4eff-96f8-ddecf20c0b11.png)
 
@@ -113,7 +113,7 @@ Fires 1 burst of 3 missiles while moving in a clear pattern and without moving d
 
 **Flamethrower Soldier** `Is a green soldier` 
 
-Carries a flamethrower and shoots fireballs one at a time, otherwise he is like a green soldier).
+Carries a flamethrower and shoots fireballs one at a time, otherwise he is like a green soldier.
 
 ![Soldado con Lanzallamas](https://user-images.githubusercontent.com/99950345/156897506-eb669465-8166-48b4-891c-d69d849ec564.png)
 
@@ -137,7 +137,7 @@ Ship carrying a soldier with a missile launcher
 
 **Kamikaze Soldiers**
 
-They are soldiers that run in a straight line and chase you if you are very close to them, with mines in front at chest height, if they hit you they do the same damage as if you step on a mine on the ground) (When you kill them they drop the mine on the ground, in the place where you kill them.
+They are soldiers that run in a straight line and chase you if you are very close to them, with mines in front at chest height, if they hit you they do the same damage as if you step on a mine on the ground. When you kill them they drop the mine on the ground, in the place where you kill them.
 
 ![Soldado Kamikaze](https://user-images.githubusercontent.com/99950345/156897532-0aedba34-d10a-4d23-9ef0-36c45708026a.png)
 
