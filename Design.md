@@ -186,7 +186,7 @@ He is on the roof of his headquarters along with 6 military cannons which launch
 | Mines | **Yes** | **Yes** | **Yes** | **Yes** | **Yes** |
 | Hostages | **Yes** | **Yes** | **Yes** | **Yes** | **Yes** |
 
-| Items/Power-ups | Level 1 | Level 2 | Level 3 | Level 4 | Level 5 |
+| Enemies | Level 1 | Level 2 | Level 3 | Level 4 | Level 5 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | Green Soldier | **Yes** | **Yes** | **Yes** | **Yes** | **Yes** |
 | Barricade Green Soldier | **Yes** | **Yes** | **Yes** | **Yes** | **Yes** |
