@@ -91,9 +91,9 @@ It has a missile launcher on top from which missiles come out one at a time.
 
 Wagon running back and forth on rails, with a soldier mounted with a rocket launcher.
 
-**Barco Lanzacohetes**
+**Rocket Launcher Boat**
 
-Barco en el que va un soldado con un lanzamisiles
+Ship carrying a soldier with a missile launcher
 
 ### Bosses:
 
