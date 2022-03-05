@@ -148,21 +148,33 @@ They are soldiers that run in a straight line and chase you if you are very clos
 He directs troops to attack you in a formation around him doing in turn shield so you can not attack the boss without first defeating the soldiers and open an opening to attack the boss, also the boss is calling soldiers to cover the openings that the player is doing.
 When the boss flees backwards begins phase 2 of the boss where we attack a helicopter that fires missile blasts forward and from which descend every so often 2 soldiers, one on each side of the helicopter.
 
+![Boss 1-1](https://user-images.githubusercontent.com/99950345/156897559-417add7a-ea18-49c0-ae98-6495a2389694.png)
+
+![Boss 1-2](https://user-images.githubusercontent.com/99950345/156897563-cadf4ed4-1882-431b-9805-0aed0743ee67.png)
+
 **Level 2** `It is a "Large Tank"` 
 
 Fires 3 quick bursts of 3 grenades while moving in all directions quickly, except diagonally.
+
+![Boss 2](https://user-images.githubusercontent.com/99950345/156897566-b4ff855a-d8e3-4ab4-ab1a-4e8b334ad3db.png)
 
 **Level 3** `A guy in a locomotive`
 
 It is a locomotive that shoots 1 burst of 3 missiles, which moves up and down a rail while 2 green soldiers appear on the sides of the locomotive.
 
+![Boss 3](https://user-images.githubusercontent.com/99950345/156897567-357000ed-cacc-486a-b3ac-99df2d6fbd32.png)
+
 **Level 4** `It is a "Large Tank"`
 
 It is a "Large Tank" that fires bursts of 3 missiles without pause while moving in all directions rapidly, even diagonally.
 
+![Boss 4](https://user-images.githubusercontent.com/99950345/156897568-e815d4d5-38da-4a13-b359-2f9b63c3bd10.png)
+
 **Level 5** `The Tyrannical Dictator`
 
 He is on the roof of his headquarters along with 6 military cannons which launch bursts of 5 missiles while the dictator goes from one side to another dodging all the attacks you throw at him, once destroyed the military cannons the dictator will run away to his ship and abandoned the island, but not before dropping a couple of aerial bombs on you without success.
+
+![Boss 5](https://user-images.githubusercontent.com/99950345/156897572-03b277eb-0e9e-49b5-9f6c-a3b1253bee74.png)
 
 ## Gameplay
 ## Controls
