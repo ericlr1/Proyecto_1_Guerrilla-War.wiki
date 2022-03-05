@@ -38,7 +38,7 @@ When rescuing a hostage this will recharge us to the maximum ammunition grenades
 
 ### Enemies:
 
-**Green soldiers** `There are two types of soldiers: green and red`
+**Green Soldier** `There are two types of soldiers: green and red`
 
 They appear at the edges or at the top of the screen, they can attack with grenades or with their machine gun (when attacking with the machine gun, they shoot consecutive shots and from level 2 onwards, bursts of 3 shots like the red ones), if we get very close to the enemies they start running in the opposite direction to us until they disappear from the screen from the sides or from above) 
 
@@ -48,7 +48,7 @@ There are also the green soldiers that are lying down, which shoot the same as t
 
 As you advance you find green soldiers with cannons. (The cannonball is like a grenade).
 
-**Red soldier**
+**Red Soldier** `There are two types of soldiers: green and red`
 
 It is like the green soldier but he cannot throw grenades and when shooting he launches a burst of 3 shots, when killing a red soldier he releases a power up, in level 1 the rocket launcher, from level 2 they can also release flamethrowers).
 
