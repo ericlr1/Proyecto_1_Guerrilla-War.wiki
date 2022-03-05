@@ -156,7 +156,7 @@ When the boss flees backwards begins phase 2 of the boss where we attack a helic
 
 Fires 3 quick bursts of 3 grenades while moving in all directions quickly, except diagonally.
 
-![Boss 2](https://user-images.githubusercontent.com/99950345/156897566-b4ff855a-d8e3-4ab4-ab1a-4e8b334ad3db.png)
+![Boss 2](https://user-images.githubusercontent.com/99950345/156897656-5f8728c5-0d8a-4668-a483-6cb383c44c61.png)
 
 **Level 3** `A guy in a locomotive`
 
