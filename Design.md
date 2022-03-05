@@ -182,6 +182,17 @@ He is on the roof of his headquarters along with 6 military cannons which launch
 | Contenido de la celda  | Contenido de la celda  |
 
 ## Gameplay
+
+The game is designed as a vertical scrolling game, the arcade game had a special game mode, because thanks to the eight-way rotary joystick, players can move the character in one direction while turning the joystick in another direction to shoot to another part of the screen. On the map you can also move horizontally, but this will not serve to advance on the map but will reload the area of the map that you left behind.
+
+On the map there are different places where the enemies can be covered as trenches or barricades, in some cases the player will have to break barricades to advance or eliminate the enemy from behind. There are also bridges that if broken slow down the player's passage through the river.
+
+At the start of the game the player is given a machine gun with no bullet limit and a limited number of grenades. As you progress through the game through the jungle, rivers, swamps and forests, we will find better weapons such as rocket launchers or flamethrowers and temporarily get on tanks which have greater firepower. Grenade, Rocket Launcher, and Flamethrower ammunition can be reset by rescuing hostages.
+
+Since some weapons have limited ammo like grenades, it's best to save as much ammo as possible for stronger enemies like tanks, military trucks, or stage bosses. Also when you take a tank it is preferable to move fast spending as little energy and ammunition as possible to use it against the bosses.
+
+In addition to defeating the enemy numbers that will appear as we advance, the hostages must also be saved, which will add points to add extra lives and the ammunition of grenades, rocket launchers and flamethrowers will be restored. But if they are killed in the crossfire, the score will be drastically reduced. At the end of each level there is a stage boss that must be defeated.
+
 ## Controls
 
 **Arcade:**
