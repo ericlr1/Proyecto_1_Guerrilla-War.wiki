@@ -176,16 +176,16 @@ He is on the roof of his headquarters along with 6 military cannons which launch
 
 ![Boss 5](https://user-images.githubusercontent.com/99950345/156897572-03b277eb-0e9e-49b5-9f6c-a3b1253bee74.png)
 
-| Primer encabezado | Segundo encabezado | Tercer encabezado | Quarto encabezado | Quinto encabezado | Sexto encabezado |
+| Items/Power-ups | Level 1 | Level 2 | Level 3 | Level 4 | Level 5 |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | 
-| Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | 
-| Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | 
-| Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | 
-| Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | 
-| Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | 
-| Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | 
-| Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | 
+| ------------- | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | 
+| ------------- | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | 
+| ------------- | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | 
+| ------------- | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | 
+| ------------- | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | 
+| ------------- | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | 
+| ------------- | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | 
+| ------------- | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda | 
 
 ## Gameplay
 
