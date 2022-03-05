@@ -141,9 +141,9 @@ In order to play Guerrilla War on PC you need to make use of an Arcade or NES ga
                                         
 Up - `Up Arrow Key`---------------------Up - `R Key`
 
-Down - `Down Arrow Key`-----------------Down - `F Key`
+Down - `Down Arrow Key`----------------Down - `F Key`
 
-Left - `Left Arrow Key`-----------------Left - `D Key`
+Left - `Left Arrow Key`------------------Left - `D Key`
 
 Right - `Right Arrow Key`---------------Right - `G Key`
 
