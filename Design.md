@@ -26,6 +26,10 @@ Level 5: `Hard`
 
 At the beginning of each level our character appears with 50 grenades (you can see the number of grenades in a counter under a grenade image at the top left of the screen), to recharge the amount of grenades you have you must rescue the hostages that are on the map.
 
+![Granada Contador](https://user-images.githubusercontent.com/99950345/156897332-f2e210a9-6eb7-4e93-86cc-db104698ead7.png)
+![Granada](https://user-images.githubusercontent.com/99950345/156897348-2a1cf32c-8d45-421a-a81d-70c2ff5fa1bd.png)
+![Explosion Granada](https://user-images.githubusercontent.com/99950345/156897353-75bb9dc2-b2b3-4f20-a15f-ab1b87413814.png)
+
 **Machine Gun** `Item` (main weapon with which our character appears)
 
 Fires bullets at constant speed and without the need to reload.
