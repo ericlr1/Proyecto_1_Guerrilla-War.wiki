@@ -10,6 +10,7 @@ When the game was popularized/distributed worldwide, multiple changes and modifi
 ### Items/Power-ups:
 `Machine Gun` (Item) (main weapon with which our character appears)
 Fires bullets at constant speed and without the need to reload.
+
 `Grenades` (Item)(object/secondary weapon with which our character appears)
 At the beginning of each level our character appears with 50 grenades (you can see the number of grenades in a counter under a grenade image at the top left of the screen), to recharge the amount of grenades you have you must rescue the hostages that are on the map.
 ### Enemies:
