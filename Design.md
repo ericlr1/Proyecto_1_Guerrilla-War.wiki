@@ -11,9 +11,13 @@ When the game was popularized/distributed worldwide, multiple changes and modifi
 ### Difficulty:
 
 Level 1: `Easy`
+
 Level 2: `Normal`
+
 Level 3: `Normal`
+
 Level 4: `Hard`
+
 Level 5: `Hard`
 
 ### Items/Power-ups:
