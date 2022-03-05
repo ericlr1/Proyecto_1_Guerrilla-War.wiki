@@ -87,6 +87,14 @@ Carries a flamethrower and shoots fireballs one at a time, otherwise he is like 
 
 It has a missile launcher on top from which missiles come out one at a time.
 
+**Rocket Launcher Wagon**
+
+Wagon running back and forth on rails, with a soldier mounted with a rocket launcher.
+
+**Barco Lanzacohetes**
+
+Barco en el que va un soldado con un lanzamisiles
+
 ### Bosses:
 
 **Level 1** `Looks like a kind of commander or captain`
@@ -97,6 +105,10 @@ When the boss flees backwards begins phase 2 of the boss where we attack a helic
 **Level 2** `It is a "Large Tank"` 
 
 Fires 3 quick bursts of 3 grenades while moving in all directions quickly, except diagonally.
+
+**Level 3**
+
+It is a locomotive that shoots 1 burst of 3 missiles, which moves up and down a rail while 2 green soldiers appear on the sides of the locomotive.
 
 ## Gameplay
 ## Controls
