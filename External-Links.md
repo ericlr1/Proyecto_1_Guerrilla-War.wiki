@@ -41,12 +41,18 @@ https://www.nintendo.com/es_LA/games/detail/arcade-archives-guerrilla-war-switch
 
 # Design
 
+https://www.minijuegos.com/juego/guerrilla-wa
+
+https://zonaarcade.forumcommunity.net/?t=62122579
+
+
 
 # UI
 
 
 # Audio
 
+https://downloads.khinsider.com/game-soundtracks/album/guerrilla-war-arcade
 
 # Art
 https://www.youtube.com/watch?v=jCYKNKPXv1w
