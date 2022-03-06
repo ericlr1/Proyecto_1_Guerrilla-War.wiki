@@ -41,7 +41,7 @@ https://www.nintendo.com/es_LA/games/detail/arcade-archives-guerrilla-war-switch
 
 # Design
 
-https://www.minijuegos.com/juego/guerrilla-wa
+https://www.minijuegos.com/juego/guerrilla-war
 
 https://zonaarcade.forumcommunity.net/?t=62122579
 
