@@ -58,11 +58,37 @@
 
 ### Player
 
+[Death]()
+
+[Machine Gun]()
+
+[Rocket Launcher]()
+
+[Flamethrower]()
+
+[Grenade]()
+
+[Grenade Explosion]()
+
 ### Green Tank
+
+[]()
+
+[]()
+
+[]()
+
+[]()
 
 ### Green Soldier
 
 ### Red Soldier
+
+### Hostage
+
+[Alive]()
+
+[Death]()
 
 ### Others
 
