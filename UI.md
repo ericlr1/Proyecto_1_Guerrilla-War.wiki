@@ -1,3 +1,11 @@
+### **Page Content**
+1. [Start of the game](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/UI#start-of-the-game)
+2. [Video game introç](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/UI#video-game-intro)
+3. [In-game interface](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/UI#in-game-interface)
+4. [Death screan](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/UI#death-screan)
+5. [Screens map](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/UI#screens-map)
+6. [End of the videogame](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/UI#end-of-the-videogame)
+
 ## Start of the game
 At the start of the game, the [CPU](https://en.wikipedia.org/wiki/Central_processing_unit), [RAM](https://en.wikipedia.org/wiki/Random-access_memory) and [ROM](https://en.wikipedia.org/wiki/Random-access_memory) are checked to see if they are working properly.
 
