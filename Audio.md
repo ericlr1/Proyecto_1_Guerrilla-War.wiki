@@ -60,13 +60,13 @@
 
 [Death]()
 
-[Machine Gun]()
+[Machine Gun](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/sounds/gwar-128.wav)
 
 [Rocket Launcher]()
 
 [Flamethrower]()
 
-[Grenade]()
+[Grenade](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/sounds/gwar-137.wav)
 
 [Grenade Explosion]()
 
@@ -78,23 +78,23 @@
 
 ### Green Soldier
 
-[Shoot]()
+[Shoot](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/sounds/gwar-128.wav)
 
-[Grenades]()
+[Grenades](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/sounds/gwar-137.wav)
 
-[Dead]()
+[Dead](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/sounds/gwar-195.wav)
 
 ### Red Soldier
 
-[Shoot]()
+[Shoot](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/sounds/gwar-128.wav)
 
-[Dead]()
+[Dead](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/sounds/gwar-195.wav)
 
 ### Hostage
 
-[Alive]()
+[Alive](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/sounds/gwar-199.wav)
 
-[Death]()
+[Death](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/sounds/gwar-182.wav)
 
 ### Boss
 
