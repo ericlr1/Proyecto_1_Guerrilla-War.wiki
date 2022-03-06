@@ -1,5 +1,5 @@
 ## Start of the game
-At the start of the game, the [CPU](https://en.wikipedia.org/wiki/Central_processing_unit), RAM and ROM are checked to see if they are working properly.
+At the start of the game, the [CPU](https://en.wikipedia.org/wiki/Central_processing_unit), [RAM](https://en.wikipedia.org/wiki/Random-access_memory) and [ROM](https://en.wikipedia.org/wiki/Random-access_memory) are checked to see if they are working properly.
 
 
 
