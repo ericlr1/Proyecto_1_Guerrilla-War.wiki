@@ -5,7 +5,7 @@ At the start of the game, the [CPU](https://en.wikipedia.org/wiki/Central_proces
 
 Next, there is an image of [Che Gevara](https://en.wikipedia.org/wiki/Che_Guevara) saying "Hail the heroes of the revolution".
 
-![](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/gh-pages/2.png)
+![](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/gh-pages/2.1.png)
 
 ##  Video game intro
 
