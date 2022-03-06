@@ -5,9 +5,20 @@
 
 ### Area 1
 
-### Level Passed
+### Boss
+
+### Map
 
 ### Game Over
+
+### Continue
+
+### Demo
+
+### Credits
+
+### 
+
 
 ## Sound Effects 
 
