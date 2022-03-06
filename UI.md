@@ -43,7 +43,7 @@ Grenade ammo:
 
 ![](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/gh-pages/7.3.png)
 
-When you advance a little in the game you get a weapon with limited ammunition such as grenades:
+When you advance a little in the game you get a weapon with limited ammo such as grenades:
 
 ![](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/gh-pages/7.3.1.png)
 
