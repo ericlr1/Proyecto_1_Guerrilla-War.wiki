@@ -98,7 +98,7 @@ palm trees and ending with the sea.
 ![Characters_Palette15_Cut](https://user-images.githubusercontent.com/99996753/156922680-3b651e31-46cf-4ca5-afb3-fb7bdbaa5a6a.png)
 
 
-Go [Up](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/Art#page-content)
+Go [Up](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/Art)
 
 Go [Home](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki)
 
