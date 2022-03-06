@@ -72,17 +72,23 @@
 
 ### Green Tank
 
-[]()
+[Idle]()
 
-[]()
-
-[]()
-
-[]()
+[Shoot]()
 
 ### Green Soldier
 
+[Shoot]()
+
+[Grenades]()
+
+[Dead]()
+
 ### Red Soldier
+
+[Shoot]()
+
+[Dead]()
 
 ### Hostage
 
@@ -90,7 +96,21 @@
 
 [Death]()
 
+### Boss
+
+[Lought]()
+
+[Heli Sound]()
+
+[Heli Rockets]()
+
 ### Others
+
+[Death Enemy Tank]()
+
+[Mine]()
+
+[Truck]()
 
 Go [Up](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/Audio#page-content)
 
