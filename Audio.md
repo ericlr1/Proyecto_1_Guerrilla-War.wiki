@@ -30,18 +30,6 @@
 
 [Map]()
 
-### Game Over
-
-![12  Game Over](https://user-images.githubusercontent.com/99950345/156934160-c4393d6e-f25d-4025-8935-8cbf4fb5fcab.png)
-
-[Game Over]()
-
-### Continue
-
-![11  Continue](https://user-images.githubusercontent.com/99950345/156934149-f391d7c8-1433-46c3-a831-671f470cd454.png)
-
-[Continue]()
-
 ### Demo
 
 ![1  Demo](https://user-images.githubusercontent.com/99950345/156933963-a5cdd7bb-f325-48ee-a7f5-b16f24632dff.png)
@@ -53,6 +41,18 @@
 ![2  Credits](https://user-images.githubusercontent.com/99950345/156934092-a3410286-1621-433e-9cf7-95a7fd583206.PNG)
 
 [Credits](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/Soundtruck/02_Credit.mp3)
+
+### Continue
+
+![11  Continue](https://user-images.githubusercontent.com/99950345/156934149-f391d7c8-1433-46c3-a831-671f470cd454.png)
+
+[Continue]()
+
+### Game Over
+
+![12  Game Over](https://user-images.githubusercontent.com/99950345/156934160-c4393d6e-f25d-4025-8935-8cbf4fb5fcab.png)
+
+[Game Over]()
 
 ## Sound Effects 
 
