@@ -2,7 +2,7 @@
 At the start of the game, the [CPU](https://en.wikipedia.org/wiki/Central_processing_unit), [RAM](https://en.wikipedia.org/wiki/Random-access_memory) and [ROM](https://en.wikipedia.org/wiki/Random-access_memory) are checked to see if they are working properly.
 
 ![](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/gh-pages/1.png)
-
+![](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/gh-pages/2.png)
 
 
 
