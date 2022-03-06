@@ -1,4 +1,4 @@
-## **Index:**
+## **Page Content**
 
 [Narrative structure](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/Design#narrative-structure)
 
