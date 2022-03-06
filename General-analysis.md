@@ -81,7 +81,9 @@ The game has two versions, the Japanese version with different names of the prot
 
 There are lots of ports of the game: [NES](https://en.wikipedia.org/wiki/Nintendo_Entertainment_System), [ZX Spectrum](https://en.wikipedia.org/wiki/ZX_Spectrum), [Amstrad CPC](https://en.wikipedia.org/wiki/Amstrad_CPC), [Apple II](https://en.wikipedia.org/wiki/Apple_II), [Commodore 64](https://en.wikipedia.org/wiki/Commodore_64) and Play Station Network. A few are still playable thanks to some arcade recompilations in [Switch](https://www.nintendo.com/es_LA/games/detail/arcade-archives-guerrilla-war-switch/) and Play Station.
 
-[Return to main page](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/)
+Go [Up](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/General-analysis)
+
+Go [Home](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki)
 
 ### Disclaimer:
 > We don't own any of the information or images of this wiki. Guerrilla Warr and all of the content used for the wiki is property of SNK. Every piece of content is used and can be used by anyone for non-commercial projects.
