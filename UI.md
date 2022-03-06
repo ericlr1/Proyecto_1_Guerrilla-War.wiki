@@ -1,4 +1,5 @@
-## UI 
+## Start of the game
+At the start of the game, the CPU, RAM and ROM are checked to see if they are working properly.
 
 
 
