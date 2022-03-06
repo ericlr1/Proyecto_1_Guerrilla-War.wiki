@@ -1,8 +1,8 @@
 ### **Page Content**
-1. [Genre](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/General-analysis#genre)
-2. [Similar games](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/General-analysis#similar-games)
-3. [Technical profile](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/General-analysis#technical-profile)
-4. [History of the game](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/General-analysis#history-of-the-game)
+1. [Mood Analysis](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/Art#mood-analysis)
+2. [Level Analysis](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/Art#level-analysis)
+3. [Sprites]()
+
 
 ## Mood Analysis
 
