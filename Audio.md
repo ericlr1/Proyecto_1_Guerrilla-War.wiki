@@ -18,12 +18,11 @@
 
 ### Continue
 
-### [Demo](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/Soundtruck/01_Demo.mp3)
+### Demo
+![image](https://user-images.githubusercontent.com/99950345/156933911-1956edf0-f8b6-4d27-aaba-9d8fb8fbcf2a.png)
+[Link](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/Soundtruck/01_Demo.mp3)
 
 ### Credits
-
-### 
-
 
 ## Sound Effects 
 
