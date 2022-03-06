@@ -9,9 +9,9 @@ Next, there is an image of [Che Gevara](https://en.wikipedia.org/wiki/Che_Guevar
 
 ##  Video game intro
 
+After the loading screens, a cinematic appears with the name of the videogame  and some airplanes dropping bombs on a ship. 
 
-
-
+![](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/gh-pages/3.png)
 
 
 
