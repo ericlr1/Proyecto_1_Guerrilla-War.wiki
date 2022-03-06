@@ -33,8 +33,8 @@ At the start of the game, at first you can see:
 
 First and second player points:
 
-![](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/gh-pages/7.1.png)
-
+![](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/gh-pages/7.4.png)
+![](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/gh-pages/7.4.1.png)
 Most recent highest score:
 
 ![](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/gh-pages/7.2.png)
