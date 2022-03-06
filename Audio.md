@@ -1,4 +1,4 @@
-## **Page Content**
+### **Page Content**
 
 1. [Background music](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/Audio#background-music)
 
