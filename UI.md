@@ -93,5 +93,6 @@ Finally, when you defeat the final boss and win the game, a Game Over text appea
 ![](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/UI/10.png)
 
 Go [Up](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/UI#start-of-the-game)
+Go [Home](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki#guerrilla-war)
 ### Disclaimer:
 > We don't own any of the information or images of this wiki. Guerrilla Warr and all of the content used for the wiki is property of SNK. Every piece of content is used and can be used by anyone for non-commercial projects.
