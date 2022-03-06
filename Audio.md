@@ -68,11 +68,11 @@
 
 [Grenade](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/sounds/gwar-137.wav)
 
-[Grenade Explosion]()
+[Grenade Explosion](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/sounds/gwar-186.wav)
 
-### Green Tank
+### Green and Orange Tank
 
-[Idle]()
+[Ride](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/sounds/gwar-191.wav)
 
 [Shoot]()
 
@@ -102,7 +102,7 @@
 
 [Heli Sound](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/sounds/gwar-129.wav)
 
-[Heli Rockets]()
+[Heli Rockets](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/sounds/gwar-186.wav)
 
 ### Others
 
