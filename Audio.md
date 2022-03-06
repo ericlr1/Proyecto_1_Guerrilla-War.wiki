@@ -98,19 +98,19 @@
 
 ### Boss
 
-[Lought]()
+[Lought](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/sounds/gwar-193.wav)
 
-[Heli Sound]()
+[Heli Sound](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/sounds/gwar-129.wav)
 
 [Heli Rockets]()
 
 ### Others
 
-[Death Enemy Tank]()
+[Death Enemy Tank](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/sounds/gwar-139.wav)
 
-[Mine]()
+[Mine](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/sounds/gwar-163.wav)
 
-[Truck]()
+[Truck](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/sounds/gwar-145.wav)
 
 Go [Up](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/Audio#page-content)
 
