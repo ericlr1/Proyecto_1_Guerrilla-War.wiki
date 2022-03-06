@@ -9,6 +9,9 @@ The game is divided in different levels in which you have to kill all the enemie
 ![](https://www.arcade-museum.com/images/118/1181242121196.png)
 ![](https://www.arcade-museum.com/images/118/1181242121197.png)
 
+## **Team Logo**
+
+![Logo Doubel Wars](https://user-images.githubusercontent.com/99950345/156937887-5b239afc-5ca1-45d1-8686-f5cbb4ff551b.jpeg)
 
 ## **Team photo**
 
