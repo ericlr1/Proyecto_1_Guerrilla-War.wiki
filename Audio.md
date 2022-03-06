@@ -8,15 +8,39 @@
 
 ### Start
 
+![3  Start](https://user-images.githubusercontent.com/99950345/156934173-ddd3252e-5836-4d64-b477-8dd1e7ed7808.PNG)
+
+[Start]()
+
 ### Area 1
+
+![4  Advance (Area 1, 4, 5)](https://user-images.githubusercontent.com/99950345/156934170-fc6d50ee-8839-4a9f-91ec-340bda5f77e3.PNG)
+
+[Arena 1]()
 
 ### Boss
 
+![5  Boss](https://user-images.githubusercontent.com/99950345/156934168-15c7bed7-9ab1-4d30-8262-2cb2d692a548.PNG)
+
+[Boss]()
+
 ### Map
+
+![7  Map](https://user-images.githubusercontent.com/99950345/156934166-8c7af4c1-5f92-41bd-9351-6cc423930448.PNG)
+
+[Map]()
 
 ### Game Over
 
+![12  Game Over](https://user-images.githubusercontent.com/99950345/156934160-c4393d6e-f25d-4025-8935-8cbf4fb5fcab.png)
+
+[Game Over]()
+
 ### Continue
+
+![11  Continue](https://user-images.githubusercontent.com/99950345/156934149-f391d7c8-1433-46c3-a831-671f470cd454.png)
+
+[Continue]()
 
 ### Demo
 
@@ -25,6 +49,10 @@
 [Demo](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/Soundtruck/01_Demo.mp3)
 
 ### Credits
+
+![2  Credits](https://user-images.githubusercontent.com/99950345/156934092-a3410286-1621-433e-9cf7-95a7fd583206.PNG)
+
+[Credits](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/Soundtruck/02_Credit.mp3)
 
 ## Sound Effects 
 
