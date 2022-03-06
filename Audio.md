@@ -1,3 +1,8 @@
+## **Page Content**
+
+1. [Background music](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/Audio#background-music)
+
+2. [Sound Effects](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/Audio#sound-effects)
 
 ## Background music
 
