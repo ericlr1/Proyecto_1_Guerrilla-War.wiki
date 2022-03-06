@@ -13,8 +13,9 @@ After the loading screens, a cinematic appears with the name of the videogame  a
 
 ![](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/gh-pages/3.png)
 
+After the animation, a screen appears with the message "The country is fighting against the cruel domination of the King. Your leader and his commanders are trying to secretly land on the coast. But the King's military is waiting to attack them".
 
-
+![](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/gh-pages/4.png)
 
 
 
