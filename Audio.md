@@ -10,25 +10,25 @@
 
 ![3  Start](https://user-images.githubusercontent.com/99950345/156934173-ddd3252e-5836-4d64-b477-8dd1e7ed7808.PNG)
 
-[Start]()
+[Start](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/Soundtruck/03_Start.mp3)
 
 ### Area 1
 
 ![4  Advance (Area 1, 4, 5)](https://user-images.githubusercontent.com/99950345/156934170-fc6d50ee-8839-4a9f-91ec-340bda5f77e3.PNG)
 
-[Arena 1]()
+[Arena 1](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/Soundtruck/04_Advance%20(Area%201%2C%204%2C%205).mp3)
 
 ### Boss
 
 ![5  Boss](https://user-images.githubusercontent.com/99950345/156934168-15c7bed7-9ab1-4d30-8262-2cb2d692a548.PNG)
 
-[Boss]()
+[Boss](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/Soundtruck/05_Boss.mp3)
 
 ### Map
 
 ![7  Map](https://user-images.githubusercontent.com/99950345/156934166-8c7af4c1-5f92-41bd-9351-6cc423930448.PNG)
 
-[Map]()
+[Map](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/Soundtruck/07_Map.mp3)
 
 ### Demo
 
