@@ -11,7 +11,7 @@ The game is divided in different levels in which you have to kill all the enemie
 
 ## **Team Logo**
 
-![Logo Doubel Wars](https://user-images.githubusercontent.com/99950345/156937887-5b239afc-5ca1-45d1-8686-f5cbb4ff551b.jpeg)
+![Logo Doubel Wars 2](https://user-images.githubusercontent.com/99950345/156938004-39bdac29-557d-4b81-b0dc-1a7ed514e3d4.png)
 
 ## **Team photo**
 
