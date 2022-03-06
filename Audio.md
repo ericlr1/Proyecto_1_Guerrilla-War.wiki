@@ -58,13 +58,13 @@
 
 ### Player
 
-[Death]()
+[Death](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/sounds/gwar-195.wav)
 
-[Machine Gun](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/sounds/gwar-128.wav)
+[Machine Gun](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/sounds/gwar-153.wav)
 
 [Rocket Launcher]()
 
-[Flamethrower]()
+[Flamethrower](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/sounds/gwar-136.wav)
 
 [Grenade](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/sounds/gwar-137.wav)
 
