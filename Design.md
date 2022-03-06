@@ -1,12 +1,12 @@
 ## **Page Content**
 
-[Narrative structure](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/Design#narrative-structure)
+[1.Narrative structure](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/Design#narrative-structure)
 
-[Analysis of Each Level](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/Design#analysis-of-each-level)
+[2.Analysis of Each Level](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/Design#analysis-of-each-level)
 
-[Gameplay](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/Design#gameplay)
+[3.Gameplay](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/Design#gameplay)
 
-[Controls](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/Design#controls)
+[4.Controls](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/wiki/Design#controls)
 
 ## Narrative structure
 
