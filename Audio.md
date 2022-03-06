@@ -1,7 +1,13 @@
 
 ## Background music
 
+### Start
 
+### Area 1
+
+### Level Passed
+
+### Game Over
 
 ## Sound Effects 
 
