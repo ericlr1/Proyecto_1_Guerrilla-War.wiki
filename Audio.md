@@ -46,13 +46,13 @@
 
 ![11  Continue](https://user-images.githubusercontent.com/99950345/156934149-f391d7c8-1433-46c3-a831-671f470cd454.png)
 
-[Continue]()
+[Continue](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/Soundtruck/12_Continue.mp3)
 
 ### Game Over
 
 ![12  Game Over](https://user-images.githubusercontent.com/99950345/156934160-c4393d6e-f25d-4025-8935-8cbf4fb5fcab.png)
 
-[Game Over]()
+[Game Over](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/main/Soundtruck/11_Game%20Over.mp3)
 
 ## Sound Effects 
 
