@@ -7,7 +7,7 @@ Next, there is an image of [Che Gevara](https://en.wikipedia.org/wiki/Che_Guevar
 
 ![](https://github.com/ericlr1/Proyecto_1_Guerrilla-War/blob/gh-pages/2.png)
 
-# # Video game intro
+##  Video game intro
 
 
 
