@@ -19,18 +19,23 @@ The game is divided in different levels in which you have to kill all the enemie
 
 ## **Team members**
 **David Ruiz**
+* Rol
 * [xdavido](https://github.com/xdavido)
 
 **Guillem Aixut**
+* Rol
 * [GuillemAixut](https://github.com/GuillemAixut)
 
 **Eric Luque**
+* Rol 
 * [ericlr1](https://github.com/ericlr1)
 
 **Marcel Sunyer**
+* Rol
 * [MarcelSunyer](https://github.com/MarcelSunyer)
 
 **Alex Dalmau**
+* Rol
 * [Dalmex](https://github.com/Dalmex)
 
 ## **Index:**
